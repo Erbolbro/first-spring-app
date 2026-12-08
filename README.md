@@ -104,7 +104,7 @@ The application returns a simple text response from the Spring controller.
 
 Hello Vistula, in my first Spring controller.
 
-![Home Page](src/main/resources/screenshots/hello.png)
+![Home Page](first-spring-app/src/main/resources/screenshots/hello.png)
 
 ---
 
@@ -122,7 +122,7 @@ When no name parameter is provided, the application displays the default greetin
 - Welcome to my first Spring Boot application.
 - Vistula University logo.
 
-![Default Greeting](src/main/resources/screenshots/greeting-default.png)
+![Default Greeting](first-spring-app/src/main/resources/screenshots/greeting-default.png)
 
 ---
 
@@ -140,8 +140,7 @@ The application receives the name parameter from the URL and passes it to the Th
 - Welcome to my first Spring Boot application.
 - Vistula University logo.
 
-![Personalized Greeting](src/main/resources/screenshots/greeting.png)
-
+![Personalized Greeting](first-spring-app/src/main/resources/screenshots/greeting.png)
 ## Learning Outcomes
 
 During this laboratory exercise, I learned how to:
