@@ -26,6 +26,7 @@ The main purpose of this project is to learn the fundamentals of Spring Boot, HT
 - Passing request parameters from the URL.
 - Transferring data from the controller to the view.
 - Displaying the Vistula University logo.
+- Supporting default and personalized greetings.
 
 ## Project Structure
 
@@ -39,14 +40,20 @@ first-spring-app/
 │   │   │       │   └── HelloController.java
 │   │   │       └── FirstSpringAppApplication.java
 │   │   └── resources/
+│   │       ├── screenshots/
+│   │       │   ├── hello.png
+│   │       │   ├── greeting-default.png
+│   │       │   └── greeting.png
 │   │       ├── static/
 │   │       │   └── images/
-│   │       │       └── vistula.jpg
+│   │       │       └── vistulaUniversity-logo.jpg
 │   │       ├── templates/
 │   │       │   └── greeting.html
 │   │       └── application.properties
 │   └── test/
 ├── pom.xml
+├── mvnw
+├── mvnw.cmd
 └── README.md
 ```
 
@@ -83,17 +90,57 @@ Linux or macOS:
 ./mvnw spring-boot:run
 ```
 
-## Example
+## Screenshots and Use Cases
 
-Open the following URL:
+### 1. Home Page
 
-http://localhost:8080/greeting?name=Vistula
+**Endpoint:** `GET /`
 
-Expected result:
+**URL:** http://localhost:8080/
+
+The application returns a simple text response from the Spring controller.
+
+**Result:**
+
+Hello Vistula, in my first Spring controller.
+
+![Home Page](src/main/resources/screenshots/hello.png)
+
+---
+
+### 2. Default Greeting
+
+**Endpoint:** `GET /greeting`
+
+**URL:** http://localhost:8080/greeting
+
+When no name parameter is provided, the application displays the default greeting using a Thymeleaf template.
+
+**Result:**
+
+- Hello, world!
+- Welcome to my first Spring Boot application.
+- Vistula University logo.
+
+![Default Greeting](src/main/resources/screenshots/greeting-default.png)
+
+---
+
+### 3. Personalized Greeting
+
+**Endpoint:** `GET /greeting?name=Vistula`
+
+**URL:** http://localhost:8080/greeting?name=Vistula
+
+The application receives the name parameter from the URL and passes it to the Thymeleaf template to display a personalized greeting.
+
+**Result:**
 
 - Hello, Vistula!
 - Welcome to my first Spring Boot application.
 - Vistula University logo.
+
+![Personalized Greeting](src/main/resources/screenshots/greeting.png)
 
 ## Learning Outcomes
 
@@ -101,17 +148,18 @@ During this laboratory exercise, I learned how to:
 
 - Create and configure a Spring Boot application.
 - Work with HTTP requests and controllers.
-- Use the MVC architectural pattern.
-- Use Spring annotations such as `@Controller`,
-  `@GetMapping`, `@ResponseBody`, and `@RequestParam`.
+- Understand the MVC architectural pattern.
+- Use Spring annotations such as `@Controller`, `@GetMapping`, `@ResponseBody`, and `@RequestParam`.
 - Work with Thymeleaf templates.
+- Pass request parameters to a controller.
+- Transfer data from a controller to a view.
 - Display static resources in a web application.
+- Test application endpoints using a web browser.
+- Document application use cases using screenshots.
 
 ## Author
 
 **Erbol Ulanov**
-
-- University: Vistula University
 - Student ID: 74918
 - Course: Java Programming
-- Assignment: Exercise 16 — Task 1
+- Assignment:Task 1
